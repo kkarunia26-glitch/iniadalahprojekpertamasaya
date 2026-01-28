@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>HOROR NUSANTARA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Creepster&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#050505;
+    color:#e0e0e0;
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    padding-top:80px;
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(0,0,0,0.9);
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:999;
+    box-shadow:0 0 20px red;
+}
+
+nav h2{
+    font-family:'Creepster',cursive;
+    color:red;
+    letter-spacing:3px;
+}
+
+nav a{
+    color:#ccc;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:red;
+}
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.9)),
+        url('https://images.unsplash.com/id/1501785888041-af3ef285b470?auto=format&fit=crop&w=1400&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-family:'Creepster',cursive;
+    font-size:64px;
+    color:red;
+    text-shadow:0 0 25px red;
+}
+
+.hero p{
+    max-width:700px;
+    margin:20px 0;
+    font-size:18px;
+}
+
+.btn{
+    padding:12px 30px;
+    background:red;
+    border:none;
+    border-radius:30px;
+    color:white;
+    cursor:pointer;
+    font-weight:600;
+    box-shadow:0 0 20px red;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:darkred;
+    box-shadow:0 0 40px red;
+}
+
+/* SECTION */
+section{
+    padding:80px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-family:'Creepster',cursive;
+    color:red;
+    font-size:48px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+/* CARD */
+.card{
+    background:#0b0b0b;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(255,0,0,0.3);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.02);
+    box-shadow:0 0 40px red;
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    filter:grayscale(100%) contrast(120%);
+}
+
+.card .content{
+    padding:20px;
+}
+
+.card h3{
+    font-family:'Creepster',cursive;
+    color:red;
+    margin-bottom:10px;
+    font-size:28px;
+}
+
+.card p{
+    font-size:14px;
+    line-height:1.6;
+}
+
+/* FOOTER */
+footer{
+    background:black;
+    text-align:center;
+    padding:30px;
+    color:#666;
+    border-top:1px solid red;
+}
+
+/* ANIMATION */
+.fade{
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s;
+}
+
+.fade.show{
+    opacity:1;
+    transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <h2>HOROR NUSANTARA</h2>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#cerita">Cerita</a>
+        <a href="#hantu">Hantu</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="home">
+    <h1>HOROR NUSANTARA</h1>
+    <p>Legenda gelap, kisah mistis, dan makhluk astral dari cerita rakyat Indonesia.</p>
+    <button class="btn" onclick="scrollToSection('cerita')">Masuk Dunia Gelap</button>
+</div>
+
+<!-- CERITA -->
+<section id="cerita">
+    <div class="section-title fade">
+        <h2>Cerita Mistis Lokal</h2>
+    </div>
+
+    <div class="grid">
+        <div class="card fade">
+            <img src="https://images.unsplash.com/id/1522163454-1b7f4a2d4d7f?auto=format&fit=crop&w=800&q=80">
+            <div class="content">
+                <h3>Rumah Tua Angker</h3>
+                <p>Konon rumah ini dihuni arwah satu keluarga yang dibantai secara tragis. Suara tangisan sering terdengar malam hari.</p>
+            </div>
+        </div>
+
+        <div class="card fade">
+            <img src="https://images.unsplash.com/id/1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80">
+            <div class="content">
+                <h3>Jalan Malam Terlarang</h3>
+                <p>Sosok wanita berdiri di tengah jalan, hilang saat didekati. Banyak pengendara mengalami kecelakaan misterius.</p>
+            </div>
+        </div>
+
+        <div class="card fade">
+            <img src="https://images.unsplash.com/id/1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80">
+            <div class="content">
+                <h3>Hutan Larangan</h3>
+                <p>Wilayah yang dipercaya sebagai kerajaan makhluk halus. Banyak orang masuk, tapi tidak pernah kembali.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- HANTU -->
+<section id="hantu">
+    <div class="section-title fade">
+        <h2>Hantu Legendaris Indonesia</h2>
+    </div>
+
+    <div class="grid">
+        <div class="card fade">
+            <img src="https://images.unsplash.com/id/1604079628321-3f6c1b6c6e4b?auto=format&fit=crop&w=800&q=80">
+            <div class="content">
+                <h3>Pocong</h3>
+                <p>Arwah orang mati yang terikat kain kafan. Muncul karena belum tenang dan masih terikat urusan dunia.</p>
+            </div>
+        </div>
+
+        <div class="card fade">
+            <img src="https://images.unsplash.com/id/1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80">
+            <div class="content">
+                <h3>Kuntilanak</h3>
+                <p>Arwah wanita meninggal saat melahirkan. Suaranya tangisan, tawanya mengerikan, rambut panjang menutupi wajah.</p>
+            </div>
+        </div>
+
+        <div class="card fade">
+            <img src="https://images.unsplash.com/id/1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80">
+            <div class="content">
+                <h3>Wewe Gombel</h3>
+                <p>Makhluk astral penculik anak-anak, sering muncul di tempat gelap dan sepi.</p>
+            </div>
+        </div>
+
+        <div class="card fade">
+            <img src="https://images.unsplash.com/id/1549880338-65ddcdfd017b?auto=format&fit=crop&w=800&q=80">
+            <div class="content">
+                <h3>Genderuwo</h3>
+                <p>Makhluk besar berbulu lebat, suka meniru suara manusia dan menyesatkan korban.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 HOROR NUSANTARA | Dunia Gelap Nusantara 😈</p>
+</footer>
+
+<script>
+function scrollToSection(id){
+    document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+
+/* ANIMASI */
+const fades = document.querySelectorAll('.fade');
+window.addEventListener('scroll', ()=>{
+    fades.forEach(el=>{
+        const pos = el.getBoundingClientRect().top;
+        if(pos < window.innerHeight - 100){
+            el.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
